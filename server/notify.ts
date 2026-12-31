@@ -1,6 +1,6 @@
 import type {
   PluginHookAgent,
-  PluginServerContext,
+  PluginHookContext,
   PluginSettings,
   PluginTurnOutcome,
 } from "@getpaseo/plugin/server";
@@ -8,7 +8,7 @@ import type { AgentPermissionRequest } from "@getpaseo/protocol/agent-types";
 import { preferences, type NotifyPreferences } from "../shared/preferences";
 import { paseoHome, previewText, readServerId, sendPhonePush, type PhonePushResult } from "./push";
 
-type PaseoApi = PluginServerContext["paseo"];
+type PaseoApi = PluginHookContext["paseo"];
 type SettingsHandle = PluginSettings<typeof preferences.schema>;
 
 interface TimelineEntry {
